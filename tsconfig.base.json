@@ -1,0 +1,18 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "module": "ESNext",
+    "moduleResolution": "Bundler",
+    "strict": true,
+    "skipLibCheck": true,
+    "forceConsistentCasingInFileNames": true,
+    "baseUrl": ".",                               
+    "paths": {
+      "@/*": ["./*"],                             // 👈 Each app can still use "@/..."
+      "@hft/shared-types/*": ["packages/shared-types/src/*"],
+      "@hft/shared-utils/*": ["packages/shared-utils/src/*"],
+      "@hft/config/*": ["packages/config/src/*"],
+      "@hft/database/*": ["packages/database/src/*"]
+    }
+  }
+}
